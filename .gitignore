@@ -1,0 +1,43 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ChromaDB vector database
+chroma_db/
+
+# FAISS index files
+*.faiss
+*.pkl
+
+# Temporary files
+*.tmp
+*.log
+temp/
+tmp/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
