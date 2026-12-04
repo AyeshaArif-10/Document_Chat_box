@@ -196,13 +196,6 @@ Enter the path of your PDF or TXT document when prompted.
 5. Enter your question in the chat interface.
 6. Receive an AI-generated answer based on your uploaded document.
 
-## 📌 Future Improvements
-
-- Support for additional document formats such as DOCX.
-- Conversation memory and chat history.
-- Multiple document uploads and combined retrieval.
-- Improved retrieval techniques and reranking.
-- Source citations showing where answers were found in documents.
 
 ## 🎯 Project Objective
 
