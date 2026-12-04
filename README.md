@@ -154,11 +154,18 @@ Add your Groq API key:
 GROQ_API_KEY=your_groq_api_key
 ```
 
-You can obtain an API key from the Groq Console.
-
-**Important:** Never upload your `.env` file or expose your API key publicly.
 
 ## ▶️ Run the Application
+## 📸 Application Screenshots
+
+### 1. Application Interface
+![Application Interface](screenshots/home.png)
+
+### 2. Document Upload
+![Document Upload](screenshots/uploaded_document.png)
+
+### 3. Chat with Your Document
+![Chat Interface](screenshots/output.png)
 
 ### Streamlit Web Application
 
